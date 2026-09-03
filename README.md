@@ -51,9 +51,11 @@ Streamlit dashboard with three financial models: a loan/investment amortization 
 ## Education
 
 **BSc, Computer Science and Economics** — University of Copenhagen · *2025 – 2028*
+
 Programming and Problem Solving, Economics, Discrete Mathematics and Algorithms, Linear Algebra, Microeconomics A, Econometrics A (in progress), Numerical Methods (in progress).
 
 **Upper Secondary School Diploma (STX)** — Frederiksborg Gymnasium og HF · *2022 – 2025*
+
 Mathematics A, Biology A, Business Economics C
 
 ---
