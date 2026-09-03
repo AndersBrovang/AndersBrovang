@@ -2,10 +2,12 @@
 
 # Anders Brovang Agergaard
 
-BSc Computer Science & Economics student — University of Copenhagen
+BSc Computer Science & Economics
+<br>
+University of Copenhagen
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrovang/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Anders.Brovang@gmail.com)
+[<img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="22" height="22" alt="LinkedIn">](https://www.linkedin.com/in/abrovang/)
+[<img src="https://cdn.simpleicons.org/gmail/D14836" width="22" height="22" alt="Email">](mailto:Anders.Brovang@gmail.com)
 
 </div>
 
