@@ -17,7 +17,7 @@ Second-year BSc student in Computer Science and Economics at the University of C
 
 ## Currently
 
-- **Working on:** quality assurance and risk management for a hospital equipment procurement list (DKK 20M+), and a Python dashboard for management reporting.
+- **Working on:** quality assurance and risk management for a hospital equipment procurement list (DKK 40M+), and a Python dashboard for management reporting.
 - **Learning:** SQL, and deepening my Python data analysis skills (pandas).
 
 ## Projects
