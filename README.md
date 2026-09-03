@@ -6,8 +6,7 @@ BSc Computer Science & Economics
 <br>
 University of Copenhagen
 
-[<img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="22" height="22" alt="LinkedIn">](https://www.linkedin.com/in/abrovang/)
-[<img src="https://cdn.simpleicons.org/gmail/D14836" width="22" height="22" alt="Email">](mailto:Anders.Brovang@gmail.com)
+[<img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="22" height="22" alt="LinkedIn">](https://www.linkedin.com/in/abrovang/) [<img src="https://cdn.simpleicons.org/gmail/D14836" width="22" height="22" alt="Email">](mailto:Anders.Brovang@gmail.com)
 
 </div>
 
@@ -62,6 +61,6 @@ Streamlit dashboard with three financial models: a loan/investment amortization 
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/abrovang/) · [Email](mailto:Anders.Brovang@gmail.com)
+A highly motivated student combining quantitative analysis with financial modelling.
 
 </div>
