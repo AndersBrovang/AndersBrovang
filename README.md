@@ -1,4 +1,4 @@
-### Hi, I'm [Your Name]
+###
 
 BSc Computer Science and Economics student at University of Copenhagen.
 Working as a student assistant with focused on data analysis, datapipline dashboard for deision makings.
