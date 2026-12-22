@@ -1,66 +1,23 @@
-<div align="center">
-
 # Anders Brovang Agergaard
 
-BSc Computer Science & Economics
-<br>
-University of Copenhagen
+Second-year BSc student in Computer Science & Economics at the University of Copenhagen, and student assistant at the Capital Region of Denmark. I use Python to clean data, build dashboards and model financial decisions.
 
-[<img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="22" height="22" alt="LinkedIn">](https://www.linkedin.com/in/abrovang/) [<img src="https://cdn.simpleicons.org/gmail/D14836" width="22" height="22" alt="Email">](mailto:Anders.Brovang@gmail.com)
-
-</div>
-
----
-
-## About
-
-Second-year BSc student in Computer Science and Economics at the University of Copenhagen, with a focus on financial markets and risk management. I build tools in Python to analyze market data and model financial decisions, and currently work as a student assistant developing data pipelines and dashboards for decision-making in the Capital Region of Denmark.
-
-## Currently
-
-- **Working on:** quality assurance and risk management for a hospital equipment procurement list (DKK 40M+), and Python dashboards for management reporting and decision making.
-- **Learning:** SQL, and deepening my Python data analysis skills (pandas).
+[Website and CV](https://andersbrovang.github.io/) · [LinkedIn](https://www.linkedin.com/in/abrovang/) · [Email](mailto:anders.brovang@gmail.com)
 
 ## Projects
 
-**[Stock Dashboard (EDA)](https://github.com/AndersBrovang/Aktie-Dashboard)**
-Web dashboard built with Streamlit for exploratory analysis of financial markets. Pulls live market data via `yfinance` and uses `pandas` to compute metrics such as moving averages and volatility.
+- **[newsmon](https://github.com/AndersBrovang/newsmon):** command line tool that collects news feeds and writes a digest by topic, with a source for every item.
+- **[Portfolio Management Dashboard](https://github.com/AndersBrovang/portfolio-project):** risk and return of a stock portfolio compared with the S&P 500, using CAPM, Sharpe and Sortino.
+- **[Financial Modelling Dashboard](https://github.com/AndersBrovang/financial-modelling-dashboard):** loan amortisation, DCF valuation and a three-statement model.
+- **[Stock Dashboard](https://github.com/AndersBrovang/Aktie-Dashboard):** price charts, daily returns and Sharpe ratio for any ticker on Yahoo Finance.
 
-**[Financial Modelling Dashboard](https://github.com/AndersBrovang/financial-modelling-dashboard)** *(in progress)*
-Streamlit dashboard with three financial models: a loan/investment amortization calculator (cash flow schedules, time value of money), a DCF valuation model (projected cash flows, present value, terminal value) and a three statement model.
+## At work
 
-## Tech Stack
+- Quality assurance and risk management on a hospital equipment procurement list above DKK 40 million.
+- A Python dashboard that gives management an overview of key metrics.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+## Tools
 
-## Experience
+Python, pandas, NumPy, Streamlit, Plotly, Git, Excel
 
-**Student Assistant (Temporary)** — Capital Region of Denmark · *Feb 2026 – Present*
-- Developed a data-driven Python dashboard giving management a consolidated overview of key metrics for decision-making.
-- Responsible for quality assurance and preparation of a procurement list exceeding DKK 40 million, with a focus on risk management and safety checks for hospital operating-department equipment.
-- Data extraction and systematic data cleaning in Python and Excel.
-
-**Student Ambassador** — Frederiksborg Gymnasium og HF · *2022 – 2025*
-- Represented the school externally and served as point of contact for prospective students.
-- Awarded with distinction for dedicated effort in the role.
-
-## Education
-
-**BSc, Computer Science and Economics** — University of Copenhagen · *2025 – 2028*
-- **Key Coursework:** Programming and Problem Solving, Discrete Mathematics and Algorithms, Linear Algebra, Microeconomics A, Econometrics A (in progress), Numerical Methods (in progress).
-
-**Upper Secondary School Diploma (STX)** — Frederiksborg Gymnasium og HF · *2022 – 2025*
-- **Key Coursework:** Mathematics A, Biology A, Business Economics C
-
----
-
-<div align="center">
-
-A highly motivated student combining quantitative analysis with financial modelling.
-
-</div>
+**Currently learning:** machine learning, financial modelling and open-source intelligence (OSINT)
