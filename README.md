@@ -8,7 +8,6 @@ University of Copenhagen
 
 [![Website](https://img.shields.io/badge/Website_and_CV-1F6F5C?style=flat-square)](https://andersbrovang.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/abrovang/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square)](mailto:anders.brovang@gmail.com)
 
 </div>
 
